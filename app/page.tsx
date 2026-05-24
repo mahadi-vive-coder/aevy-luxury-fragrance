@@ -169,10 +169,10 @@ export default function AevyPage() {
 <div
   id="mobileMenu"
   className={`fixed inset-0 z-[60] flex flex-col bg-black/95 backdrop-blur-2xl transition-all duration-700 ${
-    mobileMenuOpen
-      ? "opacity-100 pointer-events-auto"
-      : "opacity-0 pointer-events-none"
-  }`}
+  mobileMenuOpen
+    ? "opacity-100 pointer-events-auto translate-y-0"
+    : "opacity-0 pointer-events-none -translate-y-full"
+}`}
 >
   <div className="flex items-center justify-between px-8 pt-10">
     <div className="text-2xl tracking-[0.6em] font-light italic serif text-[#f5f2ed]">
@@ -345,7 +345,7 @@ export default function AevyPage() {
                     <div className="text-[0.65rem] uppercase tracking-[0.3em] text-[#b0a595]">
                       Texture / 02
                     </div>
-                    <h3 className="mt-4 text-3xl md:text-left text-3xl leading-[1.05] tracking-[-0.03em]">
+                    <h3 className="mt-4 md:text-left text-3xl leading-[1.05] tracking-[-0.03em]">
                       Reflections after dusk.
                     </h3>
                   </div>
